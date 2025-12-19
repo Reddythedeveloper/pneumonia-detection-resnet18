@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Data (Crucial: do not upload the whole dataset)
+data/
+*.zip
+*.tar.gz
+
+# Environment files
+.env
+venv/
+env/
+.conda/
+
+# Large model files
+*.pth
+*.h5
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
